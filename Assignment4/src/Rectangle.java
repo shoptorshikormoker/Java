@@ -1,0 +1,32 @@
+//Create a class named Rectangle with attributes length and width.
+public class Rectangle {
+   private double length;
+   private double width;
+    public Rectangle(){
+
+    }
+
+    public Rectangle(double length){
+        this.length = length;
+    }
+    public Rectangle(double length, double width) {
+        this.length = length;
+        this.width = width;
+    }
+
+    public void setLength(double length){
+        this.length = length;
+    }
+    public void setWidth(double width){
+        this.width = width;
+    }
+
+    public double getLength(){
+        return length;
+    }
+
+    public double getwidth(){
+        return width;
+    }
+
+}
